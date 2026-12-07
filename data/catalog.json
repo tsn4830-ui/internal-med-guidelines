@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-11-30T00:19:02+00:00",
+    "generatedAt": "2026-12-07T00:14:20+00:00",
     "source": "PubMed E-utilities",
     "notice": "Automatically imported records are pending review until curated.",
     "importedCount": 250,
@@ -177,7 +177,7 @@
         "Meta-Analysis"
       ],
       "score": 47,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42960561/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13726248/",
@@ -283,7 +283,7 @@
         "Research Support, Non-U.S. Gov't"
       ],
       "score": 46,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41496457/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12781946/",
@@ -527,6 +527,41 @@
       }
     },
     {
+      "id": "pmid-42365460",
+      "pmid": "42365460",
+      "pmcid": null,
+      "doi": "10.1177/10600280261452484",
+      "title": "Efficacy and Safety of Pioglitazone Added to Metformin and SGLT2 Inhibitors in Type 2 Diabetes: An Updated Systematic Review and Meta-analysis.",
+      "journal": "The Annals of pharmacotherapy",
+      "year": 2026,
+      "department": "Endocrinology",
+      "disease": "Type 2 Diabetes",
+      "articleType": "Meta-analysis",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "T2D",
+        "GLP-1 RA",
+        "SGLT2 inhibitor"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "score": 44,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42365460/",
+        "doi": "https://doi.org/10.1177/10600280261452484"
+      }
+    },
+    {
       "id": "pmid-43013586",
       "pmid": "43013586",
       "pmcid": "PMC13757860",
@@ -553,7 +588,7 @@
         "Review"
       ],
       "score": 44,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43013586/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13757860/",
@@ -1129,7 +1164,7 @@
         "Review"
       ],
       "score": 43,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43032774/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13762949/",
@@ -1265,7 +1300,7 @@
         "Research Support, Non-U.S. Gov't"
       ],
       "score": 42,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41958436/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13072687/",
@@ -1298,7 +1333,7 @@
         "Review"
       ],
       "score": 42,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43020872/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3485439/",
@@ -2404,7 +2439,7 @@
         "Review"
       ],
       "score": 40,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43094186/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13809738/",
@@ -3172,6 +3207,42 @@
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42801345/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9821138/",
         "doi": "https://doi.org/10.1007/s11033-026-12782-y"
+      }
+    },
+    {
+      "id": "pmid-42758305",
+      "pmid": "42758305",
+      "pmcid": "PMC13830394",
+      "doi": "10.1007/s00125-026-06856-6",
+      "title": "Menopause hormone therapy and type 2 diabetes risk and prognosis: systematic review and meta-analyses.",
+      "journal": "Diabetologia",
+      "year": 2026,
+      "department": "Endocrinology",
+      "disease": "Type 2 Diabetes",
+      "articleType": "Meta-analysis",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": true,
+      "tags": [
+        "T2D",
+        "GLP-1 RA",
+        "SGLT2 inhibitor"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "score": 40,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42758305/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13830394/",
+        "doi": "https://doi.org/10.1007/s00125-026-06856-6"
       }
     },
     {
@@ -4002,6 +4073,38 @@
       }
     },
     {
+      "id": "pmid-43136134",
+      "pmid": "43136134",
+      "pmcid": null,
+      "doi": "10.1080/03014460.2026.2739495",
+      "title": "Genetic association of ACE insertion/deletion polymorphism with essential hypertension: a systematic review and meta-analysis.",
+      "journal": "Annals of human biology",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Hypertension",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "hypertension",
+        "blood pressure"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 40,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43136134/",
+        "doi": "https://doi.org/10.1080/03014460.2026.2739495"
+      }
+    },
+    {
       "id": "pmid-42588062",
       "pmid": "42588062",
       "pmcid": "PMC13467785",
@@ -4199,7 +4302,7 @@
         "Systematic Review"
       ],
       "score": 40,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42969089/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13782440/",
@@ -7201,6 +7304,38 @@
       }
     },
     {
+      "id": "pmid-43119449",
+      "pmid": "43119449",
+      "pmcid": null,
+      "doi": "10.3949/ccjm.93a.26064",
+      "title": "2025 AHA/ACC high blood pressure guideline update: What matters in practice.",
+      "journal": "Cleveland Clinic journal of medicine",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Hypertension",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "hypertension",
+        "blood pressure"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 40,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43119449/",
+        "doi": "https://doi.org/10.3949/ccjm.93a.26064"
+      }
+    },
+    {
       "id": "pmid-43051663",
       "pmid": "43051663",
       "pmcid": "PMC13778763",
@@ -7261,7 +7396,7 @@
         "Systematic Review"
       ],
       "score": 39,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43047242/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13773704/",
@@ -7741,7 +7876,7 @@
         "Review"
       ],
       "score": 39,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42685734/",
         "doi": "https://doi.org/10.1016/S1473-3099(26)00373-7"
@@ -7841,7 +7976,7 @@
         "Systematic Review"
       ],
       "score": 39,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43080251/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13793019/",
@@ -7874,7 +8009,7 @@
         "Systematic Review"
       ],
       "score": 39,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43031605/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13759384/",
@@ -7949,6 +8084,41 @@
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42523858/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13408023/",
         "doi": "https://doi.org/10.3389/fmed.2026.1836031"
+      }
+    },
+    {
+      "id": "pmid-43126513",
+      "pmid": "43126513",
+      "pmcid": "PMC13824956",
+      "doi": "10.1183/16000617.0187-2026",
+      "title": "Reporting quality and application of exercise training principles in randomised controlled trials in COPD: a systematic review.",
+      "journal": "European respiratory review : an official journal of the European Respiratory Society",
+      "year": 2026,
+      "department": "Pulmonology",
+      "disease": "COPD",
+      "articleType": "Meta-analysis",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 5,
+      "freeFullText": true,
+      "tags": [
+        "COPD",
+        "exacerbation",
+        "inhaler"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "score": 39,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43126513/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13824956/",
+        "doi": "https://doi.org/10.1183/16000617.0187-2026"
       }
     },
     {
@@ -8216,7 +8386,7 @@
         "Meta-Analysis"
       ],
       "score": 39,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41846300/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13003898/",
@@ -8423,7 +8593,7 @@
         "Meta-Analysis"
       ],
       "score": 39,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42878584/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13668286/",
@@ -8457,7 +8627,7 @@
         "Review"
       ],
       "score": 39,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42379419/",
         "doi": "https://doi.org/10.1016/j.anai.2026.06.022"
@@ -8594,7 +8764,7 @@
         "Review"
       ],
       "score": 39,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42219146/",
         "doi": "https://doi.org/10.1016/j.anai.2026.05.034"
@@ -9178,10 +9348,43 @@
         "Review"
       ],
       "score": 39,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42528446/",
         "doi": "https://doi.org/10.1080/17843286.2026.2711066"
+      }
+    },
+    {
+      "id": "pmid-43119458",
+      "pmid": "43119458",
+      "pmcid": null,
+      "doi": "10.3949/ccjm.93a.26026",
+      "title": "GLP-1-based therapies in COPD: Benefits, risks, and unanswered questions.",
+      "journal": "Cleveland Clinic journal of medicine",
+      "year": 2026,
+      "department": "Pulmonology",
+      "disease": "COPD",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "COPD",
+        "exacerbation",
+        "inhaler"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 39,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43119458/",
+        "doi": "https://doi.org/10.3949/ccjm.93a.26026"
       }
     },
     {
@@ -9486,7 +9689,7 @@
         "Systematic Review"
       ],
       "score": 39,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42463127/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13378714/",
@@ -10036,7 +10239,7 @@
         "Review"
       ],
       "score": 39,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42364850/",
         "doi": "https://doi.org/10.1016/j.anai.2026.06.035"
@@ -10244,6 +10447,41 @@
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42961991/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13722288/",
         "doi": "https://doi.org/10.1371/journal.pone.0361608"
+      }
+    },
+    {
+      "id": "pmid-43126512",
+      "pmid": "43126512",
+      "pmcid": "PMC13824968",
+      "doi": "10.1183/16000617.0207-2026",
+      "title": "Artificial intelligence and machine learning models for COPD exacerbation prediction: a systematic literature review and gap analysis.",
+      "journal": "European respiratory review : an official journal of the European Respiratory Society",
+      "year": 2026,
+      "department": "Pulmonology",
+      "disease": "COPD",
+      "articleType": "Meta-analysis",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 5,
+      "freeFullText": true,
+      "tags": [
+        "COPD",
+        "exacerbation",
+        "inhaler"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "score": 39,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43126512/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13824968/",
+        "doi": "https://doi.org/10.1183/16000617.0207-2026"
       }
     },
     {
@@ -11120,7 +11358,7 @@
         "Systematic Review"
       ],
       "score": 38,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43100750/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13808948/",
@@ -11323,7 +11561,7 @@
         "Systematic Review"
       ],
       "score": 38,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42838123/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13644448/",
@@ -11357,7 +11595,7 @@
         "Network Meta-Analysis"
       ],
       "score": 38,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41633330/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12872084/",
@@ -11494,7 +11732,7 @@
         "Meta-Analysis"
       ],
       "score": 38,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43095034/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13796513/",
@@ -11563,7 +11801,7 @@
         "Meta-Analysis"
       ],
       "score": 38,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42021630/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13107988/",
@@ -12045,6 +12283,40 @@
       }
     },
     {
+      "id": "pmid-43142513",
+      "pmid": "43142513",
+      "pmcid": "PMC10904507",
+      "doi": "10.1007/s13300-026-01954-5",
+      "title": "Weight Management in Type 2 Diabetes: Lifestyle, Pharmacological, and Surgical Strategies for Achieving Remission and Normoglycemia.",
+      "journal": "Diabetes therapy : research, treatment and education of diabetes and related disorders",
+      "year": 2026,
+      "department": "Endocrinology",
+      "disease": "Type 2 Diabetes",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": true,
+      "tags": [
+        "T2D",
+        "GLP-1 RA",
+        "SGLT2 inhibitor"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 36,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43142513/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10904507/",
+        "doi": "https://doi.org/10.1007/s13300-026-01954-5"
+      }
+    },
+    {
       "id": "pmid-42536974",
       "pmid": "42536974",
       "pmcid": "PMC13427068",
@@ -12406,7 +12678,7 @@
         "Review"
       ],
       "score": 36,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42991931/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13737121/",
@@ -12550,6 +12822,40 @@
       }
     },
     {
+      "id": "pmid-43130924",
+      "pmid": "43130924",
+      "pmcid": "PMC13834071",
+      "doi": "10.1186/s43556-026-00689-w",
+      "title": "Type 2 diabetes-associated cognitive impairment: epidemiology, risk factors, pathophysiology, clinical features, diagnosis, and management.",
+      "journal": "Molecular biomedicine",
+      "year": 2026,
+      "department": "Endocrinology",
+      "disease": "Type 2 Diabetes",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": true,
+      "tags": [
+        "T2D",
+        "GLP-1 RA",
+        "SGLT2 inhibitor"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 36,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43130924/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13834071/",
+        "doi": "https://doi.org/10.1186/s43556-026-00689-w"
+      }
+    },
+    {
       "id": "pmid-42502138",
       "pmid": "42502138",
       "pmcid": "PMC6560016",
@@ -12683,6 +12989,40 @@
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42591706/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13462506/",
         "doi": "https://doi.org/10.1177/11795514261473664"
+      }
+    },
+    {
+      "id": "pmid-42945021",
+      "pmid": "42945021",
+      "pmcid": null,
+      "doi": "10.1007/s11695-026-09006-4",
+      "title": "Type 2 Diabetes Relapse after Roux-en-Y Gastric Bypass and Sleeve Gastrectomy: A Systematic Review and Meta-Analysis.",
+      "journal": "Obesity surgery",
+      "year": 2026,
+      "department": "Endocrinology",
+      "disease": "Type 2 Diabetes",
+      "articleType": "Meta-analysis",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "T2D",
+        "GLP-1 RA",
+        "SGLT2 inhibitor"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "score": 36,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42945021/",
+        "doi": "https://doi.org/10.1007/s11695-026-09006-4"
       }
     },
     {
@@ -13264,7 +13604,7 @@
     {
       "id": "pmid-42799754",
       "pmid": "42799754",
-      "pmcid": "PMC7670795",
+      "pmcid": "PMC13830564",
       "doi": "10.1007/s00125-026-06871-7",
       "title": "The impact of physical activity and exercise timing on metabolic health among individuals at high risk of type 2 diabetes.",
       "journal": "Diabetologia",
@@ -13288,10 +13628,10 @@
         "Review"
       ],
       "score": 36,
-      "lastChecked": "2026-09-27",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42799754/",
-        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7670795/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13830564/",
         "doi": "https://doi.org/10.1007/s00125-026-06871-7"
       }
     },
@@ -14647,6 +14987,40 @@
       }
     },
     {
+      "id": "pmid-42833878",
+      "pmid": "42833878",
+      "pmcid": "PMC13832739",
+      "doi": "10.1111/dom.71419",
+      "title": "The Ahlqvist Subphenotypes of Type 2 Diabetes: A Narrative Review of Scientific Evidence and Its Potential Contribution to Precision Diabetes.",
+      "journal": "Diabetes, obesity & metabolism",
+      "year": 2026,
+      "department": "Endocrinology",
+      "disease": "Type 2 Diabetes",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": true,
+      "tags": [
+        "T2D",
+        "GLP-1 RA",
+        "SGLT2 inhibitor"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 36,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42833878/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13832739/",
+        "doi": "https://doi.org/10.1111/dom.71419"
+      }
+    },
+    {
       "id": "pmid-42582605",
       "pmid": "42582605",
       "pmcid": "PMC13458398",
@@ -15963,6 +16337,40 @@
       }
     },
     {
+      "id": "pmid-43013942",
+      "pmid": "43013942",
+      "pmcid": null,
+      "doi": "10.1016/j.jdiacomp.2026.109452",
+      "title": "Serum folate-methionine cycle biomarkers and diabetic nephropathy in adults with type 2 diabetes mellitus: A systematic review and meta-analysis.",
+      "journal": "Journal of diabetes and its complications",
+      "year": 2026,
+      "department": "Endocrinology",
+      "disease": "Type 2 Diabetes",
+      "articleType": "Meta-analysis",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "T2D",
+        "GLP-1 RA",
+        "SGLT2 inhibitor"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "score": 36,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43013942/",
+        "doi": "https://doi.org/10.1016/j.jdiacomp.2026.109452"
+      }
+    },
+    {
       "id": "pmid-42688589",
       "pmid": "42688589",
       "pmcid": "PMC13534788",
@@ -16096,6 +16504,40 @@
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42626274/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13491212/",
         "doi": "https://doi.org/10.5527/wjn.122565"
+      }
+    },
+    {
+      "id": "pmid-42865310",
+      "pmid": "42865310",
+      "pmcid": null,
+      "doi": "10.1111/dom.71411",
+      "title": "SGLT2 Inhibitors Reduce Heart Failure Hospitalization, Cardiovascular Death and Kidney Outcomes in Type 2 Diabetes: A Meta-Analysis of Randomized Controlled Trials.",
+      "journal": "Diabetes, obesity & metabolism",
+      "year": 2026,
+      "department": "Endocrinology",
+      "disease": "Type 2 Diabetes",
+      "articleType": "Meta-analysis",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "T2D",
+        "GLP-1 RA",
+        "SGLT2 inhibitor"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "score": 36,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42865310/",
+        "doi": "https://doi.org/10.1111/dom.71411"
       }
     },
     {
@@ -16773,6 +17215,40 @@
       }
     },
     {
+      "id": "pmid-43144380",
+      "pmid": "43144380",
+      "pmcid": "PMC13840216",
+      "doi": "10.14740/jocmr6718",
+      "title": "Red Blood Cell Alloimmunization in Transfused Chronic Kidney Disease: A 2021-2026 Scoping Review.",
+      "journal": "Journal of clinical medicine research",
+      "year": 2026,
+      "department": "Nephrology",
+      "disease": "Chronic Kidney Disease",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": true,
+      "tags": [
+        "CKD",
+        "albuminuria",
+        "SGLT2 inhibitor"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 36,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43144380/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13840216/",
+        "doi": "https://doi.org/10.14740/jocmr6718"
+      }
+    },
+    {
       "id": "pmid-42538403",
       "pmid": "42538403",
       "pmcid": "PMC12798275",
@@ -16900,10 +17376,44 @@
         "Review"
       ],
       "score": 36,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43094123/",
         "doi": "https://doi.org/10.1111/jep.70753"
+      }
+    },
+    {
+      "id": "pmid-43059392",
+      "pmid": "43059392",
+      "pmcid": "PMC13817714",
+      "doi": "10.3892/mmr.2026.14075",
+      "title": "Pyruvate dehydrogenase kinase 4 in acute kidney injury and the acute kidney injury‑to‑chronic kidney disease transition: A key metabolic regulatory hub and potential therapeutic target (Review).",
+      "journal": "Molecular medicine reports",
+      "year": 2026,
+      "department": "Nephrology",
+      "disease": "Chronic Kidney Disease",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": true,
+      "tags": [
+        "CKD",
+        "albuminuria",
+        "SGLT2 inhibitor"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 36,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43059392/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13817714/",
+        "doi": "https://doi.org/10.3892/mmr.2026.14075"
       }
     },
     {
@@ -17707,7 +18217,7 @@
         "Meta-Analysis"
       ],
       "score": 36,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41640014/",
         "doi": "https://doi.org/10.1080/10641963.2026.2625124"
@@ -18349,7 +18859,7 @@
         "Review"
       ],
       "score": 36,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43032246/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13761351/",
@@ -18685,7 +19195,7 @@
         "Review"
       ],
       "score": 36,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43060567/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13781993/",
@@ -20480,40 +20990,6 @@
       }
     },
     {
-      "id": "pmid-42758305",
-      "pmid": "42758305",
-      "pmcid": "PMC5898980",
-      "doi": "10.1007/s00125-026-06856-6",
-      "title": "Menopause hormone therapy and type 2 diabetes risk and prognosis: systematic review and meta-analyses.",
-      "journal": "Diabetologia",
-      "year": 2026,
-      "department": "Endocrinology",
-      "disease": "Type 2 Diabetes",
-      "articleType": "Review",
-      "curationStatus": "pending",
-      "examPriority": "unrated",
-      "clinicalPriority": "unrated",
-      "examWeight": 5,
-      "clinicalWeight": 5,
-      "freeFullText": true,
-      "tags": [
-        "T2D",
-        "GLP-1 RA",
-        "SGLT2 inhibitor"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "score": 36,
-      "lastChecked": "2026-09-20",
-      "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42758305/",
-        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5898980/",
-        "doi": "https://doi.org/10.1007/s00125-026-06856-6"
-      }
-    },
-    {
       "id": "pmid-42807658",
       "pmid": "42807658",
       "pmcid": "PMC13617408",
@@ -20911,7 +21387,7 @@
         "Review"
       ],
       "score": 36,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43022373/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13756291/",
@@ -20949,6 +21425,40 @@
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42824052/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13626916/",
         "doi": "https://doi.org/10.3389/fphar.2026.1943398"
+      }
+    },
+    {
+      "id": "pmid-42992687",
+      "pmid": "42992687",
+      "pmcid": null,
+      "doi": "10.1097/YCO.0000000000001134",
+      "title": "Long term lithium exposure and chronic kidney disease in the elderly with bipolar disorder: a systematic review and meta-analysis.",
+      "journal": "Current opinion in psychiatry",
+      "year": 2026,
+      "department": "Nephrology",
+      "disease": "Chronic Kidney Disease",
+      "articleType": "Meta-analysis",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "CKD",
+        "albuminuria",
+        "SGLT2 inhibitor"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "score": 36,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42992687/",
+        "doi": "https://doi.org/10.1097/YCO.0000000000001134"
       }
     },
     {
@@ -22232,7 +22742,7 @@
         "Meta-Analysis"
       ],
       "score": 36,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42853207/",
         "doi": "https://doi.org/10.1097/HJH.0000000000004441"
@@ -22403,6 +22913,40 @@
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42739509/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13566153/",
         "doi": "https://doi.org/10.3390/jcm15176504"
+      }
+    },
+    {
+      "id": "pmid-43127684",
+      "pmid": "43127684",
+      "pmcid": "PMC13830019",
+      "doi": "10.1093/europace/euag292",
+      "title": "Helping each other: drugs, devices, and interventions act synergistically for the treatment of heart failure with or without arrhythmias or valvular heart disease.",
+      "journal": "Europace : European pacing, arrhythmias, and cardiac electrophysiology : journal of the working groups on cardiac pacing, arrhythmias, and cardiac cellular electrophysiology of the European Society of Cardiology",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Heart Failure",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": true,
+      "tags": [
+        "HFrEF",
+        "HFpEF",
+        "GDMT"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 36,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43127684/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13830019/",
+        "doi": "https://doi.org/10.1093/europace/euag292"
       }
     },
     {
@@ -22904,7 +23448,7 @@
         "Review"
       ],
       "score": 36,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42924581/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13712099/",
@@ -23014,6 +23558,40 @@
       }
     },
     {
+      "id": "pmid-42677938",
+      "pmid": "42677938",
+      "pmcid": null,
+      "doi": "10.1093/ejhf/xuag283",
+      "title": "Gut microbiome-derived metabolites as prognostic biomarkers in heart failure: a systematic review and meta-analysis.",
+      "journal": "European journal of heart failure",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Heart Failure",
+      "articleType": "Meta-analysis",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "HFrEF",
+        "HFpEF",
+        "GDMT"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "score": 36,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42677938/",
+        "doi": "https://doi.org/10.1093/ejhf/xuag283"
+      }
+    },
+    {
       "id": "pmid-41845564",
       "pmid": "41845564",
       "pmcid": "PMC13003885",
@@ -23040,7 +23618,7 @@
         "Review"
       ],
       "score": 36,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41845564/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13003885/",
@@ -23180,6 +23758,41 @@
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41830794/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13456387/",
         "doi": "https://doi.org/10.4103/mgr.MEDGASRES-D-25-00137"
+      }
+    },
+    {
+      "id": "pmid-42612754",
+      "pmid": "42612754",
+      "pmcid": null,
+      "doi": "10.1016/j.survophthal.2026.08.007",
+      "title": "Glucagon-like peptide-1 receptor agonists and risk of diabetic retinopathy in type 2 diabetes: A systematic review and network meta-analysis of randomized clinical trials.",
+      "journal": "Survey of ophthalmology",
+      "year": 2026,
+      "department": "Endocrinology",
+      "disease": "Type 2 Diabetes",
+      "articleType": "Meta-analysis",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "T2D",
+        "GLP-1 RA",
+        "SGLT2 inhibitor"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Systematic Review",
+        "Network Meta-Analysis",
+        "Review"
+      ],
+      "score": 36,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42612754/",
+        "doi": "https://doi.org/10.1016/j.survophthal.2026.08.007"
       }
     },
     {
@@ -23445,7 +24058,7 @@
         "Meta-Analysis"
       ],
       "score": 36,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41816957/",
         "doi": "https://doi.org/10.1080/10641963.2026.2643329"
@@ -23580,7 +24193,7 @@
         "Review"
       ],
       "score": 36,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43011228/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13748227/",
@@ -24189,7 +24802,7 @@
         "Review"
       ],
       "score": 36,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43046616/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13784240/",
@@ -24223,7 +24836,7 @@
         "Systematic Review"
       ],
       "score": 36,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42820648/",
         "doi": "https://doi.org/10.1111/jorc.70085"
@@ -24256,7 +24869,7 @@
         "Review"
       ],
       "score": 36,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43070414/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13794887/",
@@ -25342,6 +25955,40 @@
       }
     },
     {
+      "id": "pmid-42816448",
+      "pmid": "42816448",
+      "pmcid": null,
+      "doi": "10.1111/dom.71406",
+      "title": "Effects of a Low-Carbohydrate Diet Combined With Exercise on HbA1c in Adults With Type 2 Diabetes: A Bayesian Multilevel Network and Dose-Response Meta-Analysis.",
+      "journal": "Diabetes, obesity & metabolism",
+      "year": 2026,
+      "department": "Endocrinology",
+      "disease": "Type 2 Diabetes",
+      "articleType": "Meta-analysis",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "T2D",
+        "GLP-1 RA",
+        "SGLT2 inhibitor"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Network Meta-Analysis",
+        "Review"
+      ],
+      "score": 36,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42816448/",
+        "doi": "https://doi.org/10.1111/dom.71406"
+      }
+    },
+    {
       "id": "pmid-42452596",
       "pmid": "42452596",
       "pmcid": "PMC13363150",
@@ -25811,7 +26458,7 @@
         "Review"
       ],
       "score": 36,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43022455/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13756534/",
@@ -27203,6 +27850,40 @@
       }
     },
     {
+      "id": "pmid-42982613",
+      "pmid": "42982613",
+      "pmcid": "PMC13826921",
+      "doi": "10.1093/europace/euag313",
+      "title": "Controversy: atrial fibrillation ablation should be performed in patients with HFpEF- pro and contra.",
+      "journal": "Europace : European pacing, arrhythmias, and cardiac electrophysiology : journal of the working groups on cardiac pacing, arrhythmias, and cardiac cellular electrophysiology of the European Society of Cardiology",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Heart Failure",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": true,
+      "tags": [
+        "HFrEF",
+        "HFpEF",
+        "GDMT"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 36,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42982613/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13826921/",
+        "doi": "https://doi.org/10.1093/europace/euag313"
+      }
+    },
+    {
       "id": "pmid-42472171",
       "pmid": "42472171",
       "pmcid": "PMC13379679",
@@ -27748,6 +28429,39 @@
       }
     },
     {
+      "id": "pmid-43130039",
+      "pmid": "43130039",
+      "pmcid": "PMC13831759",
+      "doi": "10.1002/14651858.CD016048.pub2",
+      "title": "Community health worker-led interventions for hypertension.",
+      "journal": "The Cochrane database of systematic reviews",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Hypertension",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": true,
+      "tags": [
+        "hypertension",
+        "blood pressure"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 36,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43130039/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13831759/",
+        "doi": "https://doi.org/10.1002/14651858.CD016048.pub2"
+      }
+    },
+    {
       "id": "pmid-42666414",
       "pmid": "42666414",
       "pmcid": "PMC13522666",
@@ -27982,6 +28696,40 @@
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42797018/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13610206/",
         "doi": "https://doi.org/10.3390/nu18183035"
+      }
+    },
+    {
+      "id": "pmid-43123392",
+      "pmid": "43123392",
+      "pmcid": "PMC13830349",
+      "doi": "10.1007/s11886-026-02456-3",
+      "title": "Clonal Hematopoiesis and Heart Failure.",
+      "journal": "Current cardiology reports",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Heart Failure",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": true,
+      "tags": [
+        "HFrEF",
+        "HFpEF",
+        "GDMT"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 36,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43123392/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13830349/",
+        "doi": "https://doi.org/10.1007/s11886-026-02456-3"
       }
     },
     {
@@ -28415,7 +29163,7 @@
         "Review"
       ],
       "score": 36,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43096991/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13811541/",
@@ -28555,6 +29303,40 @@
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42564434/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13444291/",
         "doi": "https://doi.org/10.4314/ahs.v26i2.12"
+      }
+    },
+    {
+      "id": "pmid-43121302",
+      "pmid": "43121302",
+      "pmcid": "PMC13819983",
+      "doi": "10.1093/ckj/sfag392",
+      "title": "Chronic kidney disease as a natural model of accelerated cognitive ageing: mechanisms and novel therapeutic directions.",
+      "journal": "Clinical kidney journal",
+      "year": 2026,
+      "department": "Nephrology",
+      "disease": "Chronic Kidney Disease",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": true,
+      "tags": [
+        "CKD",
+        "albuminuria",
+        "SGLT2 inhibitor"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 36,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43121302/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13819983/",
+        "doi": "https://doi.org/10.1093/ckj/sfag392"
       }
     },
     {
@@ -28754,7 +29536,7 @@
         "Meta-Analysis"
       ],
       "score": 36,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42892351/",
         "doi": "https://doi.org/10.1016/j.cpcardiol.2026.103487"
@@ -29399,6 +30181,39 @@
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42443375/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8246029/",
         "doi": "https://doi.org/10.1038/s41440-026-02725-2"
+      }
+    },
+    {
+      "id": "pmid-43132858",
+      "pmid": "43132858",
+      "pmcid": "PMC12930422",
+      "doi": "10.1038/s41440-026-02883-3",
+      "title": "Brain and hypertension: from autonomic regulation to blood pressure dynamics and brain health.",
+      "journal": "Hypertension research : official journal of the Japanese Society of Hypertension",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Hypertension",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": true,
+      "tags": [
+        "hypertension",
+        "blood pressure"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 36,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43132858/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12930422/",
+        "doi": "https://doi.org/10.1038/s41440-026-02883-3"
       }
     },
     {
@@ -30404,7 +31219,7 @@
         "Review"
       ],
       "score": 36,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43012496/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13753879/",
@@ -30676,6 +31491,40 @@
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42456158/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13372264/",
         "doi": "https://doi.org/10.2196/95596"
+      }
+    },
+    {
+      "id": "pmid-43137935",
+      "pmid": "43137935",
+      "pmcid": "PMC13837450",
+      "doi": "10.2196/90964",
+      "title": "Application of AI in Heart Failure Care Pathways: Systematic Review.",
+      "journal": "JMIR cardio",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Heart Failure",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": true,
+      "tags": [
+        "HFrEF",
+        "HFpEF",
+        "GDMT"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 36,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43137935/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13837450/",
+        "doi": "https://doi.org/10.2196/90964"
       }
     },
     {
@@ -31110,7 +31959,7 @@
         "Review"
       ],
       "score": 36,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42954720/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13721815/",
@@ -31818,7 +32667,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42955320/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13793295/",
@@ -32089,7 +32938,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43017485/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13753335/",
@@ -32190,7 +33039,7 @@
         "Systematic Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42685454/",
         "doi": "https://doi.org/10.1016/j.ijnurstu.2026.105679"
@@ -32398,6 +33247,40 @@
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42620617/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13486188/",
         "doi": "https://doi.org/10.3389/fmicb.2026.1904655"
+      }
+    },
+    {
+      "id": "pmid-42977534",
+      "pmid": "42977534",
+      "pmcid": null,
+      "doi": "10.1111/dom.71497",
+      "title": "Therapeutic Signals Without Histologic Certainty: FGF Analogues in Compensated MASH Cirrhosis-A Systematic Review and Meta-Analysis.",
+      "journal": "Diabetes, obesity & metabolism",
+      "year": 2026,
+      "department": "Gastroenterology",
+      "disease": "Cirrhosis",
+      "articleType": "Meta-analysis",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "ascites",
+        "varices",
+        "hepatic encephalopathy"
+      ],
+      "publicationTypes": [
+        "Systematic Review",
+        "Journal Article",
+        "Meta-Analysis"
+      ],
+      "score": 35,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42977534/",
+        "doi": "https://doi.org/10.1111/dom.71497"
       }
     },
     {
@@ -32629,7 +33512,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42571241/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13451903/",
@@ -32866,7 +33749,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42922100/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13691404/",
@@ -33211,6 +34094,40 @@
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42589893/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13467214/",
         "doi": "https://doi.org/10.3390/jcm15155789"
+      }
+    },
+    {
+      "id": "pmid-43121632",
+      "pmid": "43121632",
+      "pmcid": "PMC13821063",
+      "doi": "10.14218/JCTH.2026.00495",
+      "title": "The \"Weeping Liver\" and Beyond: A Perspective on Lymphatic Failure in Liver Cirrhosis.",
+      "journal": "Journal of clinical and translational hepatology",
+      "year": 2026,
+      "department": "Gastroenterology",
+      "disease": "Cirrhosis",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 5,
+      "freeFullText": true,
+      "tags": [
+        "ascites",
+        "varices",
+        "hepatic encephalopathy"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 35,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43121632/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13821063/",
+        "doi": "https://doi.org/10.14218/JCTH.2026.00495"
       }
     },
     {
@@ -33577,7 +34494,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43095314/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13797340/",
@@ -33982,7 +34899,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42997017/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13740840/",
@@ -34323,6 +35240,40 @@
       "lastChecked": "2026-07-19",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42437309/"
+      }
+    },
+    {
+      "id": "pmid-42493360",
+      "pmid": "42493360",
+      "pmcid": null,
+      "doi": "10.1016/j.surge.2026.07.002",
+      "title": "Risk and predictors of postoperative mortality in patients with liver cirrhosis undergoing trauma laparotomy: A systematic review and meta-analysis with meta-regression.",
+      "journal": "The surgeon : journal of the Royal Colleges of Surgeons of Edinburgh and Ireland",
+      "year": 2026,
+      "department": "Gastroenterology",
+      "disease": "Cirrhosis",
+      "articleType": "Meta-analysis",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "ascites",
+        "varices",
+        "hepatic encephalopathy"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "score": 35,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42493360/",
+        "doi": "https://doi.org/10.1016/j.surge.2026.07.002"
       }
     },
     {
@@ -35234,7 +36185,7 @@
         "Systematic Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41875306/",
         "doi": "https://doi.org/10.1097/HEP.0000000000001749"
@@ -35403,7 +36354,7 @@
         "Meta-Analysis"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42869414/",
         "doi": "https://doi.org/10.1016/j.ijid.2026.109180"
@@ -35602,7 +36553,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43069616/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13791204/",
@@ -35668,7 +36619,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42970042/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3156964/",
@@ -36176,7 +37127,7 @@
         "Meta-Analysis"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42405817/",
         "doi": "https://doi.org/10.1080/15412555.2026.2689394"
@@ -36582,7 +37533,7 @@
         "Systematic Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42874904/",
         "doi": "https://doi.org/10.1016/j.ejphar.2026.179437"
@@ -36714,7 +37665,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42757456/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13592807/",
@@ -37223,7 +38174,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42290137/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13274129/",
@@ -37426,7 +38377,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42576448/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13777331/",
@@ -37460,7 +38411,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42992558/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13766671/",
@@ -37493,7 +38444,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43040191/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7108010/",
@@ -37527,7 +38478,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43036457/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13769553/",
@@ -37561,7 +38512,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42997829/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13742852/",
@@ -37764,7 +38715,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43028548/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13763216/",
@@ -37974,6 +38925,39 @@
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42634798/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13499992/",
         "doi": "https://doi.org/10.2147/COPD.S623486"
+      }
+    },
+    {
+      "id": "pmid-43120126",
+      "pmid": "43120126",
+      "pmcid": null,
+      "doi": "10.1007/s00228-026-04235-z",
+      "title": "Intermittent versus continuous infusion: the role of infusion rate of beta-lactam antibiotics in sepsis and septic shock - a narrative review with GRADE-informed appraisal.",
+      "journal": "European journal of clinical pharmacology",
+      "year": 2026,
+      "department": "Infectious Diseases",
+      "disease": "Sepsis",
+      "articleType": "Meta-analysis",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "sepsis",
+        "shock",
+        "ICU"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "score": 35,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43120126/",
+        "doi": "https://doi.org/10.1007/s00228-026-04235-z"
       }
     },
     {
@@ -38792,6 +39776,40 @@
       }
     },
     {
+      "id": "pmid-43141749",
+      "pmid": "43141749",
+      "pmcid": "PMC13838459",
+      "doi": "10.21037/jtd-2026-2909",
+      "title": "How many eosinophil measurements does a chronic obstructive pulmonary disease patient need?-temporal variability, phenotypic classification and precision treatment decisions: a narrative review.",
+      "journal": "Journal of thoracic disease",
+      "year": 2026,
+      "department": "Pulmonology",
+      "disease": "COPD",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 5,
+      "freeFullText": true,
+      "tags": [
+        "COPD",
+        "exacerbation",
+        "inhaler"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 35,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43141749/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13838459/",
+        "doi": "https://doi.org/10.21037/jtd-2026-2909"
+      }
+    },
+    {
       "id": "pmid-42590151",
       "pmid": "42590151",
       "pmcid": "PMC13466698",
@@ -39527,7 +40545,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43036701/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13770465/",
@@ -40511,7 +41529,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42992200/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13738231/",
@@ -40578,7 +41596,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43061249/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13784885/",
@@ -41156,7 +42174,7 @@
         "Systematic Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42484485/",
         "doi": "https://doi.org/10.1080/25310429.2026.2684901"
@@ -41224,7 +42242,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42896716/",
         "doi": "https://doi.org/10.1016/j.ctim.2026.103462"
@@ -42512,7 +43530,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43079173/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13796534/",
@@ -42546,7 +43564,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43041955/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13771910/",
@@ -42818,7 +43836,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43091640/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13805282/",
@@ -42891,6 +43909,40 @@
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42513495/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13413408/",
         "doi": "https://doi.org/10.3390/jcm15145580"
+      }
+    },
+    {
+      "id": "pmid-43129603",
+      "pmid": "43129603",
+      "pmcid": "PMC13825653",
+      "doi": "10.1016/j.jctube.2026.100652",
+      "title": "COPD-like phenotypes after pulmonary tuberculosis: Structural, functional and biological pathways within post-tuberculosis lung disease.",
+      "journal": "Journal of clinical tuberculosis and other mycobacterial diseases",
+      "year": 2026,
+      "department": "Pulmonology",
+      "disease": "COPD",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 5,
+      "freeFullText": true,
+      "tags": [
+        "COPD",
+        "exacerbation",
+        "inhaler"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 35,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43129603/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13825653/",
+        "doi": "https://doi.org/10.1016/j.jctube.2026.100652"
       }
     },
     {
@@ -43597,7 +44649,7 @@
         "Systematic Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42319775/",
         "doi": "https://doi.org/10.1080/15412555.2026.2656201"
@@ -43630,7 +44682,7 @@
         "Systematic Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42261907/",
         "doi": "https://doi.org/10.1080/15412555.2026.2672707"
@@ -43732,7 +44784,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42405224/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13332477/",
@@ -44172,7 +45224,7 @@
         "Review"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42956541/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13738018/",
@@ -44407,7 +45459,7 @@
         "Meta-Analysis"
       ],
       "score": 35,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42765290/",
         "doi": "https://doi.org/10.1097/MEG.0000000000003280"
@@ -44809,7 +45861,7 @@
         "Review"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42033452/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13114134/",
@@ -45010,7 +46062,7 @@
         "Review"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41964170/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13078224/",
@@ -45411,7 +46463,7 @@
         "Review"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43080563/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13793931/",
@@ -45945,7 +46997,7 @@
         "Review"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43080689/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13793542/",
@@ -46080,7 +47132,7 @@
         "Review"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43106362/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8982275/",
@@ -46450,7 +47502,7 @@
         "Review"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43022194/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13755167/",
@@ -46518,7 +47570,7 @@
         "Review"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43022151/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13755240/",
@@ -47187,7 +48239,7 @@
         "Review"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43022190/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13755222/",
@@ -47390,7 +48442,7 @@
         "Meta-Analysis"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42623550/",
         "doi": "https://doi.org/10.1177/09612033261479099"
@@ -47791,7 +48843,7 @@
         "Review"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43083119/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13803894/",
@@ -47926,11 +48978,46 @@
         "Review"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43093850/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13808415/",
         "doi": "https://doi.org/10.3390/v18111232"
+      }
+    },
+    {
+      "id": "pmid-43109082",
+      "pmid": "43109082",
+      "pmcid": "PMC13816613",
+      "doi": "10.1093/nar/gkag1278",
+      "title": "Emerging roles of Fanconi anemia proteins in R-loop homeostasis and genome stability.",
+      "journal": "Nucleic acids research",
+      "year": 2026,
+      "department": "Hematology",
+      "disease": "Anemia",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 4,
+      "freeFullText": true,
+      "tags": [
+        "iron deficiency",
+        "B12",
+        "hemolysis"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "score": 34,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43109082/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13816613/",
+        "doi": "https://doi.org/10.1093/nar/gkag1278"
       }
     },
     {
@@ -48027,7 +49114,7 @@
         "Review"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43080753/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13795220/",
@@ -48129,7 +49216,7 @@
         "Review"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43007565/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13751884/",
@@ -48261,7 +49348,7 @@
         "Review"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43022167/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13755221/",
@@ -48295,7 +49382,7 @@
         "Review"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43022244/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13755267/",
@@ -48329,7 +49416,7 @@
         "Review"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43022150/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13755235/",
@@ -48362,7 +49449,7 @@
         "Review"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42775040/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13595065/",
@@ -48395,7 +49482,7 @@
         "Review"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42699108/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13543987/",
@@ -48429,7 +49516,7 @@
         "Review"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42710554/",
         "doi": "https://doi.org/10.1016/j.autrev.2026.104184"
@@ -48461,7 +49548,7 @@
         "Review"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43095277/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13797224/",
@@ -48593,7 +49680,7 @@
         "Review"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42842810/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13743720/",
@@ -49263,7 +50350,7 @@
         "Review"
       ],
       "score": 34,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43017495/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13753346/",
@@ -49335,6 +50422,39 @@
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42645799/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13512597/",
         "doi": "https://doi.org/10.3390/hematolrep18040060"
+      }
+    },
+    {
+      "id": "pmid-43121985",
+      "pmid": "43121985",
+      "pmcid": "PMC13821093",
+      "doi": "10.2147/IJN.S657814",
+      "title": "A Disease-Node Framework for Biomaterials in Systemic Lupus Erythematosus: Targeted Delivery, Immune Reprogramming, Precision Diagnostics, and Tissue Repair.",
+      "journal": "International journal of nanomedicine",
+      "year": 2026,
+      "department": "Rheumatology",
+      "disease": "Systemic Lupus Erythematosus",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 4,
+      "freeFullText": true,
+      "tags": [
+        "SLE",
+        "lupus nephritis"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 34,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43121985/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13821093/",
+        "doi": "https://doi.org/10.2147/IJN.S657814"
       }
     },
     {
@@ -49627,7 +50747,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43102050/",
         "doi": "https://doi.org/10.3892/mmr.2026.14083"
@@ -49659,7 +50779,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42961865/",
         "doi": "https://doi.org/10.1080/10641963.2026.2756089"
@@ -49699,11 +50819,44 @@
       }
     },
     {
+      "id": "pmid-43126283",
+      "pmid": "43126283",
+      "pmcid": null,
+      "doi": "10.1016/j.brainresbull.2026.112249",
+      "title": "Type 2 Diabetes Mellitus and Alzheimer's Disease: A Critical Review of Glymphatic Dysfunction as a Potential Contributing Pathway.",
+      "journal": "Brain research bulletin",
+      "year": 2026,
+      "department": "Endocrinology",
+      "disease": "Type 2 Diabetes",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "T2D",
+        "GLP-1 RA",
+        "SGLT2 inhibitor"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43126283/",
+        "doi": "https://doi.org/10.1016/j.brainresbull.2026.112249"
+      }
+    },
+    {
       "id": "pmid-42892508",
       "pmid": "42892508",
       "pmcid": null,
       "doi": "10.1016/j.ejphar.2026.179440",
-      "title": "Tryptophan Metabolism in Heart Failure: Mechanisms, Biomarker Potential, and Therapeutic Implications.",
+      "title": "Tryptophan metabolism in heart failure: Mechanisms, biomarker potential, and therapeutic implications.",
       "journal": "European journal of pharmacology",
       "year": 2026,
       "department": "Cardiology",
@@ -49725,7 +50878,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-10-18",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42892508/",
         "doi": "https://doi.org/10.1016/j.ejphar.2026.179440"
@@ -49925,6 +51078,38 @@
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42705977/",
         "doi": "https://doi.org/10.1016/j.semnephrol.2026.151718"
+      }
+    },
+    {
+      "id": "pmid-43139188",
+      "pmid": "43139188",
+      "pmcid": null,
+      "doi": "10.1016/j.vph.2026.107735",
+      "title": "Toward remission in pulmonary arterial hypertension: From hemodynamic improvement to disease modification - A Japanese perspective.",
+      "journal": "Vascular pharmacology",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Hypertension",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "hypertension",
+        "blood pressure"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43139188/",
+        "doi": "https://doi.org/10.1016/j.vph.2026.107735"
       }
     },
     {
@@ -50289,6 +51474,39 @@
       }
     },
     {
+      "id": "pmid-43138789",
+      "pmid": "43138789",
+      "pmcid": null,
+      "doi": "10.1152/ajpheart.90183.2026",
+      "title": "The extracellular vesicle-expanded model of heart failure with preserved ejection fraction: A framework for phenotype-specific signaling.",
+      "journal": "American journal of physiology. Heart and circulatory physiology",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Heart Failure",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "HFrEF",
+        "HFpEF",
+        "GDMT"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43138789/",
+        "doi": "https://doi.org/10.1152/ajpheart.90183.2026"
+      }
+    },
+    {
       "id": "pmid-42790670",
       "pmid": "42790670",
       "pmcid": null,
@@ -50509,7 +51727,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42869734/",
         "doi": "https://doi.org/10.1016/j.otc.2026.07.001"
@@ -50579,6 +51797,39 @@
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42709646/",
         "doi": "https://doi.org/10.1159/crm/abtag009"
+      }
+    },
+    {
+      "id": "pmid-43132340",
+      "pmid": "43132340",
+      "pmcid": null,
+      "doi": "10.1016/j.eprac.2026.10.018",
+      "title": "The Impact of Semaglutide on Mental Health in Adults with Type 2 Diabetes or Obesity: A Systematic Review and Meta-Analysis.",
+      "journal": "Endocrine practice : official journal of the American College of Endocrinology and the American Association of Clinical Endocrinologists",
+      "year": 2026,
+      "department": "Endocrinology",
+      "disease": "Type 2 Diabetes",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "T2D",
+        "GLP-1 RA",
+        "SGLT2 inhibitor"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43132340/",
+        "doi": "https://doi.org/10.1016/j.eprac.2026.10.018"
       }
     },
     {
@@ -50674,7 +51925,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42772347/",
         "doi": "https://doi.org/10.1053/j.ajkd.2026.05.025"
@@ -51697,6 +52948,39 @@
       }
     },
     {
+      "id": "pmid-43003330",
+      "pmid": "43003330",
+      "pmcid": null,
+      "doi": "10.1016/j.ejphar.2026.179543",
+      "title": "Restoring myocardial sodium-calcium homeostasis: A central mechanism of empagliflozin in heart failure.",
+      "journal": "European journal of pharmacology",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Heart Failure",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "HFrEF",
+        "HFpEF",
+        "GDMT"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43003330/",
+        "doi": "https://doi.org/10.1016/j.ejphar.2026.179543"
+      }
+    },
+    {
       "id": "pmid-42727632",
       "pmid": "42727632",
       "pmcid": null,
@@ -52047,7 +53331,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42155597/",
         "doi": "https://doi.org/10.1152/physiol.00019.2023"
@@ -52116,39 +53400,6 @@
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42790545/",
         "doi": "https://doi.org/10.1016/j.brainresbull.2026.112140"
-      }
-    },
-    {
-      "id": "pmid-43059392",
-      "pmid": "43059392",
-      "pmcid": null,
-      "doi": "10.3892/mmr.2026.14075",
-      "title": "Pyruvate dehydrogenase kinase 4 in acute kidney injury and the acute kidney injury‑to‑chronic kidney disease transition: A key metabolic regulatory hub and potential therapeutic target (Review).",
-      "journal": "Molecular medicine reports",
-      "year": 2026,
-      "department": "Nephrology",
-      "disease": "Chronic Kidney Disease",
-      "articleType": "Review",
-      "curationStatus": "pending",
-      "examPriority": "unrated",
-      "clinicalPriority": "unrated",
-      "examWeight": 5,
-      "clinicalWeight": 5,
-      "freeFullText": false,
-      "tags": [
-        "CKD",
-        "albuminuria",
-        "SGLT2 inhibitor"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "score": 32,
-      "lastChecked": "2026-11-30",
-      "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43059392/",
-        "doi": "https://doi.org/10.3892/mmr.2026.14075"
       }
     },
     {
@@ -52767,7 +54018,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42456906/",
         "doi": "https://doi.org/10.1016/j.jep.2026.122186"
@@ -53103,6 +54354,70 @@
       }
     },
     {
+      "id": "pmid-42854589",
+      "pmid": "42854589",
+      "pmcid": null,
+      "doi": "10.1016/j.sleep.2026.109307",
+      "title": "Obstructive sleep apnoea and Alzheimer's disease pathology: a review of plausible pathological mechanisms and potential modifying impact of hypertension.",
+      "journal": "Sleep medicine",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Hypertension",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "hypertension",
+        "blood pressure"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42854589/",
+        "doi": "https://doi.org/10.1016/j.sleep.2026.109307"
+      }
+    },
+    {
+      "id": "pmid-43076356",
+      "pmid": "43076356",
+      "pmcid": null,
+      "doi": "10.1080/17476348.2026.2769532",
+      "title": "Obstructive sleep apnea and hypertension: pathophysiological links, blood pressure phenotypes and treatment effects.",
+      "journal": "Expert review of respiratory medicine",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Hypertension",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "hypertension",
+        "blood pressure"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43076356/",
+        "doi": "https://doi.org/10.1080/17476348.2026.2769532"
+      }
+    },
+    {
       "id": "pmid-42467408",
       "pmid": "42467408",
       "pmcid": null,
@@ -53230,6 +54545,39 @@
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42547492/",
         "doi": "https://doi.org/10.1017/S0007114526108137"
+      }
+    },
+    {
+      "id": "pmid-43125512",
+      "pmid": "43125512",
+      "pmcid": null,
+      "doi": "10.4037/aacnacc2026992",
+      "title": "Nursing-Focused Guide to Baroreflex Activation Therapy in Heart Failure.",
+      "journal": "AACN advanced critical care",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Heart Failure",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "HFrEF",
+        "HFpEF",
+        "GDMT"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43125512/",
+        "doi": "https://doi.org/10.4037/aacnacc2026992"
       }
     },
     {
@@ -53559,6 +54907,39 @@
       }
     },
     {
+      "id": "pmid-43126682",
+      "pmid": "43126682",
+      "pmcid": null,
+      "doi": "10.1002/jum.70584",
+      "title": "Multiparametric Ultrasound in Chronic Kidney Disease: Biological Basis, Clinical Evidence, and Translational Challenges.",
+      "journal": "Journal of ultrasound in medicine : official journal of the American Institute of Ultrasound in Medicine",
+      "year": 2026,
+      "department": "Nephrology",
+      "disease": "Chronic Kidney Disease",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "CKD",
+        "albuminuria",
+        "SGLT2 inhibitor"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43126682/",
+        "doi": "https://doi.org/10.1002/jum.70584"
+      }
+    },
+    {
       "id": "pmid-42783040",
       "pmid": "42783040",
       "pmcid": null,
@@ -53683,7 +55064,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42053567/",
         "doi": "https://doi.org/10.1152/physiol.00007.2026"
@@ -54404,10 +55785,43 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43045245/",
         "doi": "https://doi.org/10.1016/j.cger.2026.08.009"
+      }
+    },
+    {
+      "id": "pmid-43137666",
+      "pmid": "43137666",
+      "pmcid": null,
+      "doi": "10.1007/s11892-026-01650-5",
+      "title": "Management of Type 2 Diabetes in High-Altitude Mountaineers, Trekkers and Pilgrims: A Narrative Review.",
+      "journal": "Current diabetes reports",
+      "year": 2026,
+      "department": "Endocrinology",
+      "disease": "Type 2 Diabetes",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "T2D",
+        "GLP-1 RA",
+        "SGLT2 inhibitor"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43137666/",
+        "doi": "https://doi.org/10.1007/s11892-026-01650-5"
       }
     },
     {
@@ -54540,6 +55954,39 @@
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42747104/",
         "doi": "https://doi.org/10.3791/74093"
+      }
+    },
+    {
+      "id": "pmid-43132665",
+      "pmid": "43132665",
+      "pmcid": null,
+      "doi": "10.1016/j.ejim.2026.107311",
+      "title": "Lipoprotein(a) in chronic kidney disease: from genetic burden to proteomic risk signatures in the cardiovascular-kidney-metabolic era.",
+      "journal": "European journal of internal medicine",
+      "year": 2026,
+      "department": "Nephrology",
+      "disease": "Chronic Kidney Disease",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "CKD",
+        "albuminuria",
+        "SGLT2 inhibitor"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43132665/",
+        "doi": "https://doi.org/10.1016/j.ejim.2026.107311"
       }
     },
     {
@@ -54734,7 +56181,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42303153/",
         "doi": "https://doi.org/10.1016/j.cca.2026.121184"
@@ -54800,7 +56247,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42826872/",
         "doi": "https://doi.org/10.1016/j.bbadis.2026.168489"
@@ -55127,7 +56574,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42803408/",
         "doi": "https://doi.org/10.1097/SPC.0000000000000823"
@@ -55229,6 +56676,38 @@
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42397326/",
         "doi": "https://doi.org/10.1053/j.akdh.2026.02.003"
+      }
+    },
+    {
+      "id": "pmid-42988029",
+      "pmid": "42988029",
+      "pmcid": null,
+      "doi": "10.1016/j.cpcardiol.2026.103507",
+      "title": "Hypertension among civil servants: a cross-sectional study in Osun state, Nigeria.",
+      "journal": "Current problems in cardiology",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Hypertension",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "hypertension",
+        "blood pressure"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42988029/",
+        "doi": "https://doi.org/10.1016/j.cpcardiol.2026.103507"
       }
     },
     {
@@ -55530,6 +57009,39 @@
       }
     },
     {
+      "id": "pmid-43125515",
+      "pmid": "43125515",
+      "pmcid": null,
+      "doi": "10.4037/aacnacc2026607",
+      "title": "Heart Failure Management With Pulmonary Artery Pressure Monitoring.",
+      "journal": "AACN advanced critical care",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Heart Failure",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "HFrEF",
+        "HFpEF",
+        "GDMT"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43125515/",
+        "doi": "https://doi.org/10.4037/aacnacc2026607"
+      }
+    },
+    {
       "id": "pmid-42797275",
       "pmid": "42797275",
       "pmcid": null,
@@ -55757,39 +57269,6 @@
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42619634/",
         "doi": "https://doi.org/10.1111/head.70131"
-      }
-    },
-    {
-      "id": "pmid-42612754",
-      "pmid": "42612754",
-      "pmcid": null,
-      "doi": "10.1016/j.survophthal.2026.08.007",
-      "title": "Glucagon-like peptide-1 receptor agonists and risk of diabetic retinopathy in type 2 diabetes: A systematic review and network meta-analysis of randomized clinical trials.",
-      "journal": "Survey of ophthalmology",
-      "year": 2026,
-      "department": "Endocrinology",
-      "disease": "Type 2 Diabetes",
-      "articleType": "Review",
-      "curationStatus": "pending",
-      "examPriority": "unrated",
-      "clinicalPriority": "unrated",
-      "examWeight": 5,
-      "clinicalWeight": 5,
-      "freeFullText": false,
-      "tags": [
-        "T2D",
-        "GLP-1 RA",
-        "SGLT2 inhibitor"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "score": 32,
-      "lastChecked": "2026-08-23",
-      "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42612754/",
-        "doi": "https://doi.org/10.1016/j.survophthal.2026.08.007"
       }
     },
     {
@@ -56049,7 +57528,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42018662/",
         "doi": "https://doi.org/10.1080/10641963.2026.2663394"
@@ -56188,6 +57667,72 @@
       }
     },
     {
+      "id": "pmid-43132585",
+      "pmid": "43132585",
+      "pmcid": null,
+      "doi": "10.1136/heartjnl-2025-327084",
+      "title": "Fluid and sodium restriction in heart failure: physiology, current evidence and future perspectives.",
+      "journal": "Heart (British Cardiac Society)",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Heart Failure",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "HFrEF",
+        "HFpEF",
+        "GDMT"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43132585/",
+        "doi": "https://doi.org/10.1136/heartjnl-2025-327084"
+      }
+    },
+    {
+      "id": "pmid-43125511",
+      "pmid": "43125511",
+      "pmcid": null,
+      "doi": "10.4037/aacnacc2026157",
+      "title": "Finding the Balance: Integration of Palliative Care in Acute Heart Failure Care.",
+      "journal": "AACN advanced critical care",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Heart Failure",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "HFrEF",
+        "HFpEF",
+        "GDMT"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43125511/",
+        "doi": "https://doi.org/10.4037/aacnacc2026157"
+      }
+    },
+    {
       "id": "pmid-42822678",
       "pmid": "42822678",
       "pmcid": null,
@@ -56247,7 +57792,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42998519/",
         "doi": "https://doi.org/10.1016/j.ejmech.2026.119482"
@@ -56317,6 +57862,40 @@
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42752066/",
         "doi": "https://doi.org/10.1016/j.adaj.2026.06.004"
+      }
+    },
+    {
+      "id": "pmid-42533713",
+      "pmid": "42533713",
+      "pmcid": null,
+      "doi": "10.1093/ejhf/xuag243",
+      "title": "Evaluation and management of heart failure patients with liver disease: European Journal of Heart Failure international expert position paper.",
+      "journal": "European journal of heart failure",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Heart Failure",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "HFrEF",
+        "HFpEF",
+        "GDMT"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review",
+        "Consensus Statement"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42533713/",
+        "doi": "https://doi.org/10.1093/ejhf/xuag243"
       }
     },
     {
@@ -56508,7 +58087,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42810479/",
         "doi": "https://doi.org/10.1016/j.cpcardiol.2026.103470"
@@ -56540,7 +58119,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42720262/",
         "doi": "https://doi.org/10.1080/10641963.2026.2728373"
@@ -56572,7 +58151,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42298753/",
         "doi": "https://doi.org/10.1080/10641963.2026.2685125"
@@ -56637,7 +58216,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42826222/",
         "doi": "https://doi.org/10.1080/10641963.2026.2731624"
@@ -56707,39 +58286,6 @@
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42762920/",
         "doi": "https://doi.org/10.1016/j.diabres.2026.113575"
-      }
-    },
-    {
-      "id": "pmid-42816448",
-      "pmid": "42816448",
-      "pmcid": null,
-      "doi": "10.1111/dom.71406",
-      "title": "Effects of a Low-Carbohydrate Diet Combined With Exercise on HbA1c in Adults With Type 2 Diabetes: A Bayesian Multilevel Network and Dose-Response Meta-Analysis.",
-      "journal": "Diabetes, obesity & metabolism",
-      "year": 2026,
-      "department": "Endocrinology",
-      "disease": "Type 2 Diabetes",
-      "articleType": "Review",
-      "curationStatus": "pending",
-      "examPriority": "unrated",
-      "clinicalPriority": "unrated",
-      "examWeight": 5,
-      "clinicalWeight": 5,
-      "freeFullText": false,
-      "tags": [
-        "T2D",
-        "GLP-1 RA",
-        "SGLT2 inhibitor"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "score": 32,
-      "lastChecked": "2026-10-04",
-      "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42816448/",
-        "doi": "https://doi.org/10.1111/dom.71406"
       }
     },
     {
@@ -56908,6 +58454,39 @@
       }
     },
     {
+      "id": "pmid-42349873",
+      "pmid": "42349873",
+      "pmcid": null,
+      "doi": "10.1093/ejhf/xuag211",
+      "title": "Does phenotypic heterogeneity in heart failure with preserved ejection fraction imply mechanistic heterogeneity? The myth of a phenotype-directed therapeutic framework and the mandate for a falsifiable hypothesis.",
+      "journal": "European journal of heart failure",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Heart Failure",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "HFrEF",
+        "HFpEF",
+        "GDMT"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42349873/",
+        "doi": "https://doi.org/10.1093/ejhf/xuag211"
+      }
+    },
+    {
       "id": "pmid-42548165",
       "pmid": "42548165",
       "pmcid": null,
@@ -56999,7 +58578,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42314922/",
         "doi": "https://doi.org/10.1016/j.cca.2026.121186"
@@ -57098,7 +58677,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43045302/",
         "doi": "https://doi.org/10.1016/j.cld.2026.08.006"
@@ -57625,7 +59204,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43039576/",
         "doi": "https://doi.org/10.1016/j.hfc.2026.08.001"
@@ -57658,7 +59237,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43039588/",
         "doi": "https://doi.org/10.1016/j.hfc.2026.09.003"
@@ -57691,7 +59270,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42594981/",
         "doi": "https://doi.org/10.1016/j.cca.2026.121278"
@@ -57923,6 +59502,38 @@
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42754969/",
         "doi": "https://doi.org/10.1111/pace.70415"
+      }
+    },
+    {
+      "id": "pmid-43116440",
+      "pmid": "43116440",
+      "pmcid": null,
+      "doi": "10.1177/13872877261505825",
+      "title": "Cerebral small vessel disease as a mediator of hypertension-associated cognitive decline: A systematic review.",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Hypertension",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "hypertension",
+        "blood pressure"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43116440/",
+        "doi": "https://doi.org/10.1177/13872877261505825"
       }
     },
     {
@@ -58255,6 +59866,39 @@
       }
     },
     {
+      "id": "pmid-43063617",
+      "pmid": "43063617",
+      "pmcid": null,
+      "doi": "10.1016/j.jdiacomp.2026.109453",
+      "title": "Beyond weight loss: GLP-1-based therapies and the reversal of type 2 diabetes pathophysiology.",
+      "journal": "Journal of diabetes and its complications",
+      "year": 2026,
+      "department": "Endocrinology",
+      "disease": "Type 2 Diabetes",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "T2D",
+        "GLP-1 RA",
+        "SGLT2 inhibitor"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43063617/",
+        "doi": "https://doi.org/10.1016/j.jdiacomp.2026.109453"
+      }
+    },
+    {
       "id": "pmid-42612493",
       "pmid": "42612493",
       "pmcid": null,
@@ -58281,10 +59925,43 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42612493/",
         "doi": "https://doi.org/10.1016/j.bioelechem.2026.109433"
+      }
+    },
+    {
+      "id": "pmid-43122573",
+      "pmid": "43122573",
+      "pmcid": null,
+      "doi": "10.1080/14779072.2026.2772708",
+      "title": "Beyond conventional comorbidities in heart failure: a phenotype-specific approach to under-recognized conditions in HFrEF and HFpEF.",
+      "journal": "Expert review of cardiovascular therapy",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Heart Failure",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "HFrEF",
+        "HFpEF",
+        "GDMT"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43122573/",
+        "doi": "https://doi.org/10.1080/14779072.2026.2772708"
       }
     },
     {
@@ -58510,7 +60187,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-08",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42967552/",
         "doi": "https://doi.org/10.1016/j.cpcardiol.2026.103492"
@@ -58576,7 +60253,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42854804/",
         "doi": "https://doi.org/10.1016/j.amjcard.2026.10.001"
@@ -58646,6 +60323,39 @@
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42556113/",
         "doi": "https://doi.org/10.1016/j.biopha.2026.119815"
+      }
+    },
+    {
+      "id": "pmid-43057074",
+      "pmid": "43057074",
+      "pmcid": null,
+      "doi": "10.1016/j.ijmedinf.2026.106806",
+      "title": "Artificial intelligence in chronic kidney disease care: An integrative review of outcomes and sociotechnical factors.",
+      "journal": "International journal of medical informatics",
+      "year": 2026,
+      "department": "Nephrology",
+      "disease": "Chronic Kidney Disease",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "CKD",
+        "albuminuria",
+        "SGLT2 inhibitor"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43057074/",
+        "doi": "https://doi.org/10.1016/j.ijmedinf.2026.106806"
       }
     },
     {
@@ -58741,10 +60451,43 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42712144/",
         "doi": "https://doi.org/10.1093/ajh/hpag111"
+      }
+    },
+    {
+      "id": "pmid-43137677",
+      "pmid": "43137677",
+      "pmcid": null,
+      "doi": "10.1007/s10741-026-10706-3",
+      "title": "Amyloid cardiomyopathy in the modern heart failure era: emerging diagnostic, therapeutic, and systems-based considerations.",
+      "journal": "Heart failure reviews",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Heart Failure",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "HFrEF",
+        "HFpEF",
+        "GDMT"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 32,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43137677/",
+        "doi": "https://doi.org/10.1007/s10741-026-10706-3"
       }
     },
     {
@@ -58872,7 +60615,7 @@
         "Review"
       ],
       "score": 32,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42632317/",
         "doi": "https://doi.org/10.1016/j.jpba.2026.117711"
@@ -59463,7 +61206,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43036145/",
         "doi": "https://doi.org/10.1002/ddr.70412"
@@ -59495,7 +61238,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42448106/",
         "doi": "https://doi.org/10.1016/j.accpm.2026.101896"
@@ -59532,6 +61275,38 @@
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42747338/",
         "doi": "https://doi.org/10.20452/pamw.17398"
+      }
+    },
+    {
+      "id": "pmid-43140202",
+      "pmid": "43140202",
+      "pmcid": null,
+      "doi": "10.1177/10892532261514755",
+      "title": "Vocal Cord Dysfunction After Open Thoracic Aortic Surgery-an Underrecognized Complication Associated With Postoperative Pneumonia: A Systematic Review and Meta-Analysis.",
+      "journal": "Seminars in cardiothoracic and vascular anesthesia",
+      "year": 2026,
+      "department": "Pulmonology",
+      "disease": "Pneumonia",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "CAP",
+        "antibiotics"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 31,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43140202/",
+        "doi": "https://doi.org/10.1177/10892532261514755"
       }
     },
     {
@@ -59625,7 +61400,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42424994/",
         "doi": "https://doi.org/10.1016/j.jcrc.2026.155678"
@@ -60187,7 +61962,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42872922/",
         "doi": "https://doi.org/10.1080/08923973.2026.2746677"
@@ -60257,6 +62032,39 @@
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42407193/",
         "doi": "https://doi.org/10.1016/j.plrev.2026.07.001"
+      }
+    },
+    {
+      "id": "pmid-43116455",
+      "pmid": "43116455",
+      "pmcid": null,
+      "doi": "10.1177/08850666261507964",
+      "title": "The Sepsis Spectrum: A Trajectory-Based Framework Integrating Established and Emerging Constructs.",
+      "journal": "Journal of intensive care medicine",
+      "year": 2026,
+      "department": "Infectious Diseases",
+      "disease": "Sepsis",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "sepsis",
+        "shock",
+        "ICU"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 31,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43116455/",
+        "doi": "https://doi.org/10.1177/08850666261507964"
       }
     },
     {
@@ -60352,7 +62160,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43072528/",
         "doi": "https://doi.org/10.1016/j.cgh.2026.10.037"
@@ -60385,7 +62193,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43107658/",
         "doi": "https://doi.org/10.15403/jgld-7750"
@@ -60450,7 +62258,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42998553/",
         "doi": "https://doi.org/10.1016/j.cyto.2026.157230"
@@ -60776,7 +62584,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-01",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42927821/",
         "doi": "https://doi.org/10.1016/j.clim.2026.110787"
@@ -60941,7 +62749,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42869337/",
         "doi": "https://doi.org/10.1016/j.fitote.2026.107511"
@@ -61072,10 +62880,43 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43045657/",
         "doi": "https://doi.org/10.1111/apt.71107"
+      }
+    },
+    {
+      "id": "pmid-41690854",
+      "pmid": "41690854",
+      "pmcid": null,
+      "doi": "10.1016/j.arbres.2026.01.011",
+      "title": "Rethinking GOLD E: The Significance of a Single Moderate Exacerbation in COPD.",
+      "journal": "Archivos de bronconeumologia",
+      "year": 2026,
+      "department": "Pulmonology",
+      "disease": "COPD",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "COPD",
+        "exacerbation",
+        "inhaler"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 31,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41690854/",
+        "doi": "https://doi.org/10.1016/j.arbres.2026.01.011"
       }
     },
     {
@@ -61138,7 +62979,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43045311/",
         "doi": "https://doi.org/10.1016/j.cld.2026.08.012"
@@ -61303,7 +63144,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43014802/",
         "doi": "https://doi.org/10.1080/17474124.2026.2763519"
@@ -61435,7 +63276,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43045312/",
         "doi": "https://doi.org/10.1016/j.cld.2026.08.016"
@@ -61731,7 +63572,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43051059/",
         "doi": "https://doi.org/10.1016/j.resinv.2026.101541"
@@ -61938,7 +63779,7 @@
       "pmid": "42932989",
       "pmcid": null,
       "doi": "10.1152/ajpendo.00549.2025",
-      "title": "One Carbon Metabolism - The Missing Link for Cancer and Sepsis.",
+      "title": "One-carbon metabolism: the missing link for cancer and sepsis.",
       "journal": "American journal of physiology. Endocrinology and metabolism",
       "year": 2026,
       "department": "Infectious Diseases",
@@ -61960,7 +63801,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-01",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42932989/",
         "doi": "https://doi.org/10.1152/ajpendo.00549.2025"
@@ -62191,7 +64032,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43045307/",
         "doi": "https://doi.org/10.1016/j.cld.2026.08.013"
@@ -62256,7 +64097,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-22",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43044747/",
         "doi": "https://doi.org/10.1016/j.ejphar.2026.179580"
@@ -62290,7 +64131,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43042824/",
         "doi": "https://doi.org/10.3791/75227"
@@ -62327,6 +64168,39 @@
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42435486/",
         "doi": "https://doi.org/10.1016/j.prp.2026.156619"
+      }
+    },
+    {
+      "id": "pmid-42962568",
+      "pmid": "42962568",
+      "pmcid": null,
+      "doi": "10.1016/j.clnu.2026.106820",
+      "title": "Metabolic phenotypes in sepsis: A conceptual framework for phenotype-informed nutrition.",
+      "journal": "Clinical nutrition (Edinburgh, Scotland)",
+      "year": 2026,
+      "department": "Infectious Diseases",
+      "disease": "Sepsis",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "sepsis",
+        "shock",
+        "ICU"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 31,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42962568/",
+        "doi": "https://doi.org/10.1016/j.clnu.2026.106820"
       }
     },
     {
@@ -62422,7 +64296,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41504509/",
         "doi": "https://doi.org/10.1080/15412555.2025.2599583"
@@ -62521,7 +64395,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-22",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42961144/",
         "doi": "https://doi.org/10.1111/jgh.70860"
@@ -62619,7 +64493,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-10-25",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42913750/",
         "doi": "https://doi.org/10.1016/j.ijbiomac.2026.155011"
@@ -62817,7 +64691,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43045304/",
         "doi": "https://doi.org/10.1016/j.cld.2026.08.014"
@@ -62949,7 +64823,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43045306/",
         "doi": "https://doi.org/10.1016/j.cld.2026.08.008"
@@ -62986,6 +64860,40 @@
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42471103/",
         "doi": "https://doi.org/10.1016/j.cpcardiol.2026.103404"
+      }
+    },
+    {
+      "id": "pmid-43003304",
+      "pmid": "43003304",
+      "pmcid": null,
+      "doi": "10.1016/j.jiac.2026.103123",
+      "title": "Imported melioidosis with septic shock in a short-term visitor from Cambodia to Japan: a case report and literature review of imported cases in Japan.",
+      "journal": "Journal of infection and chemotherapy : official journal of the Japan Society of Chemotherapy",
+      "year": 2026,
+      "department": "Infectious Diseases",
+      "disease": "Sepsis",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "sepsis",
+        "shock",
+        "ICU"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Case Reports",
+        "Review"
+      ],
+      "score": 31,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43003304/",
+        "doi": "https://doi.org/10.1016/j.jiac.2026.103123"
       }
     },
     {
@@ -63048,7 +64956,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-22",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43020766/",
         "doi": "https://doi.org/10.1016/j.medine.2026.502619"
@@ -63113,7 +65021,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42966612/",
         "doi": "https://doi.org/10.1016/j.cmi.2026.10.031"
@@ -63146,7 +65054,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42971500/",
         "doi": "https://doi.org/10.1016/j.canlet.2026.218933"
@@ -63670,7 +65578,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43094103/",
         "doi": "https://doi.org/10.1080/14656566.2026.2770343"
@@ -63833,10 +65741,42 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42994614/",
         "doi": "https://doi.org/10.1016/j.cmi.2026.11.001"
+      }
+    },
+    {
+      "id": "pmid-43130589",
+      "pmid": "43130589",
+      "pmcid": null,
+      "doi": "10.1128/aac.00955-26",
+      "title": "Echinocandins in the prevention and treatment of Pneumocystis jirovecii pneumonia: a reappraisal of current evidence.",
+      "journal": "Antimicrobial agents and chemotherapy",
+      "year": 2026,
+      "department": "Pulmonology",
+      "disease": "Pneumonia",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "CAP",
+        "antibiotics"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 31,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43130589/",
+        "doi": "https://doi.org/10.1128/aac.00955-26"
       }
     },
     {
@@ -64161,7 +66101,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42413821/",
         "doi": "https://doi.org/10.1016/j.accpm.2026.101887"
@@ -64292,7 +66232,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43034002/",
         "doi": "https://doi.org/10.1016/j.rmed.2026.109297"
@@ -64329,6 +66269,39 @@
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42486788/",
         "doi": "https://doi.org/10.1097/HC9.0000000000000989"
+      }
+    },
+    {
+      "id": "pmid-43110409",
+      "pmid": "43110409",
+      "pmcid": null,
+      "doi": "10.1016/j.rmed.2026.109326",
+      "title": "Conceptualizing COPD pathogenesis using the bronchiectasis vicious vortex.",
+      "journal": "Respiratory medicine",
+      "year": 2026,
+      "department": "Pulmonology",
+      "disease": "COPD",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "COPD",
+        "exacerbation",
+        "inhaler"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 31,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43110409/",
+        "doi": "https://doi.org/10.1016/j.rmed.2026.109326"
       }
     },
     {
@@ -64521,7 +66494,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42485981/",
         "doi": "https://doi.org/10.1016/j.jcrc.2026.155696"
@@ -64657,6 +66630,39 @@
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42636988/",
         "doi": "https://doi.org/10.1016/j.rmed.2026.109121"
+      }
+    },
+    {
+      "id": "pmid-43068640",
+      "pmid": "43068640",
+      "pmcid": null,
+      "doi": "10.1016/j.diagmicrobio.2026.117762",
+      "title": "Blood-based rapid molecular diagnostics for sepsis: current advances, clinical applications, and future perspectives.",
+      "journal": "Diagnostic microbiology and infectious disease",
+      "year": 2026,
+      "department": "Infectious Diseases",
+      "disease": "Sepsis",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "sepsis",
+        "shock",
+        "ICU"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 31,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43068640/",
+        "doi": "https://doi.org/10.1016/j.diagmicrobio.2026.117762"
       }
     },
     {
@@ -65049,7 +67055,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-10-18",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42858833/",
         "doi": "https://doi.org/10.1016/j.clim.2026.110782"
@@ -65114,10 +67120,43 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42498978/",
         "doi": "https://doi.org/10.1080/14760584.2026.2708194"
+      }
+    },
+    {
+      "id": "pmid-43131978",
+      "pmid": "43131978",
+      "pmcid": null,
+      "doi": "10.1016/j.jclinane.2026.112394",
+      "title": "Abrupt vs gradual discontinuation of corticosteroids in septic shock: a systematic review and meta-analysis.",
+      "journal": "Journal of clinical anesthesia",
+      "year": 2026,
+      "department": "Infectious Diseases",
+      "disease": "Sepsis",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 5,
+      "freeFullText": false,
+      "tags": [
+        "sepsis",
+        "shock",
+        "ICU"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 31,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43131978/",
+        "doi": "https://doi.org/10.1016/j.jclinane.2026.112394"
       }
     },
     {
@@ -65375,7 +67414,7 @@
         "Review"
       ],
       "score": 30,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43008995/",
         "doi": "https://doi.org/10.1016/j.autrev.2026.104236"
@@ -65440,7 +67479,7 @@
         "Review"
       ],
       "score": 30,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43044297/",
         "doi": "https://doi.org/10.1016/j.humimm.2026.112129"
@@ -65472,7 +67511,7 @@
         "Review"
       ],
       "score": 30,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41560594/",
         "doi": "https://doi.org/10.1080/08916934.2025.2612417"
@@ -65698,7 +67737,7 @@
         "Review"
       ],
       "score": 30,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43010834/",
         "doi": "https://doi.org/10.1002/acr.80204"
@@ -65731,7 +67770,7 @@
         "Review"
       ],
       "score": 30,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42986211/",
         "doi": "https://doi.org/10.1080/17474086.2026.2761140"
@@ -65764,7 +67803,7 @@
         "Review"
       ],
       "score": 30,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42604982/",
         "doi": "https://doi.org/10.1080/16078454.2026.2715918"
@@ -65800,6 +67839,39 @@
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42604798/",
         "doi": "https://doi.org/10.1177/09612033261477825"
+      }
+    },
+    {
+      "id": "pmid-43113162",
+      "pmid": "43113162",
+      "pmcid": null,
+      "doi": "10.1111/vox.70431",
+      "title": "Prevalence, clinical impact and therapeutic management of anaemia and iron deficiency in patients awaiting liver transplant: A systematic review.",
+      "journal": "Vox sanguinis",
+      "year": 2026,
+      "department": "Hematology",
+      "disease": "Anemia",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 4,
+      "freeFullText": false,
+      "tags": [
+        "iron deficiency",
+        "B12",
+        "hemolysis"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 30,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43113162/",
+        "doi": "https://doi.org/10.1111/vox.70431"
       }
     },
     {
@@ -66055,7 +68127,7 @@
         "Review"
       ],
       "score": 30,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42980647/",
         "doi": "https://doi.org/10.1080/14740338.2026.2756129"
@@ -66088,7 +68160,7 @@
         "Review"
       ],
       "score": 30,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41933276/",
         "doi": "https://doi.org/10.1080/16078454.2026.2650062"
@@ -66185,7 +68257,7 @@
         "Review"
       ],
       "score": 30,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43063022/",
         "doi": "https://doi.org/10.1080/03007995.2026.2763874"
@@ -66219,7 +68291,7 @@
         "Review"
       ],
       "score": 30,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43062076/",
         "doi": "https://doi.org/10.23938/ASSN.1179"
@@ -66412,7 +68484,7 @@
         "Review"
       ],
       "score": 30,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43039206/",
         "doi": "https://doi.org/10.1016/j.autrev.2026.104246"
@@ -66476,7 +68548,7 @@
         "Review"
       ],
       "score": 30,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43072469/",
         "doi": "https://doi.org/10.1016/j.autrev.2026.104259"
@@ -66540,7 +68612,7 @@
         "Review"
       ],
       "score": 30,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43019452/",
         "doi": "https://doi.org/10.1177/09612033261503059"
@@ -66641,6 +68713,38 @@
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42287686/",
         "doi": "https://doi.org/10.1093/ajcp/aqag071"
+      }
+    },
+    {
+      "id": "pmid-43139018",
+      "pmid": "43139018",
+      "pmcid": null,
+      "doi": "10.1177/09612033261512829",
+      "title": "Digital health technology applications in systemic lupus Erythematosus: A scoping review.",
+      "journal": "Lupus",
+      "year": 2026,
+      "department": "Rheumatology",
+      "disease": "Systemic Lupus Erythematosus",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 4,
+      "freeFullText": false,
+      "tags": [
+        "SLE",
+        "lupus nephritis"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 30,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43139018/",
+        "doi": "https://doi.org/10.1177/09612033261512829"
       }
     },
     {
@@ -66840,6 +68944,39 @@
       }
     },
     {
+      "id": "pmid-43118514",
+      "pmid": "43118514",
+      "pmcid": null,
+      "doi": "10.1016/j.intimp.2026.117777",
+      "title": "CAR-engineered regulatory T cells for autoimmune hemolytic anemia: a novel strategy to restore immune tolerance.",
+      "journal": "International immunopharmacology",
+      "year": 2026,
+      "department": "Hematology",
+      "disease": "Anemia",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 4,
+      "freeFullText": false,
+      "tags": [
+        "iron deficiency",
+        "B12",
+        "hemolysis"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 30,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43118514/",
+        "doi": "https://doi.org/10.1016/j.intimp.2026.117777"
+      }
+    },
+    {
       "id": "pmid-42610550",
       "pmid": "42610550",
       "pmcid": null,
@@ -66930,7 +69067,7 @@
         "Review"
       ],
       "score": 30,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42674134/",
         "doi": "https://doi.org/10.1016/j.autrev.2026.104174"
@@ -67036,6 +69173,38 @@
       }
     },
     {
+      "id": "pmid-43122699",
+      "pmid": "43122699",
+      "pmcid": null,
+      "doi": "10.1002/jmv.71208",
+      "title": "A Heuristic, Speculative Model for the Origins of Systemic Lupus Erythematosus.",
+      "journal": "Journal of medical virology",
+      "year": 2026,
+      "department": "Rheumatology",
+      "disease": "Systemic Lupus Erythematosus",
+      "articleType": "Review",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 4,
+      "clinicalWeight": 4,
+      "freeFullText": false,
+      "tags": [
+        "SLE",
+        "lupus nephritis"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "score": 30,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43122699/",
+        "doi": "https://doi.org/10.1002/jmv.71208"
+      }
+    },
+    {
       "id": "pmid-42648304",
       "pmid": "42648304",
       "pmcid": null,
@@ -67099,6 +69268,39 @@
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42669046/",
         "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13522998/",
         "doi": "https://doi.org/10.1093/europace/euag153"
+      }
+    },
+    {
+      "id": "pmid-43114790",
+      "pmid": "43114790",
+      "pmcid": "PMC13821039",
+      "doi": "10.18553/jmcp.2026.32.12.1529",
+      "title": "Expert consensus on best practice for prior authorization in pulmonary arterial hypertension using a modified Delphi method.",
+      "journal": "Journal of managed care & specialty pharmacy",
+      "year": 2026,
+      "department": "Cardiology",
+      "disease": "Hypertension",
+      "articleType": "Article",
+      "curationStatus": "pending",
+      "examPriority": "unrated",
+      "clinicalPriority": "unrated",
+      "examWeight": 5,
+      "clinicalWeight": 5,
+      "freeFullText": true,
+      "tags": [
+        "hypertension",
+        "blood pressure"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "score": 26,
+      "lastChecked": "2026-12-07",
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43114790/",
+        "pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13821039/",
+        "doi": "https://doi.org/10.18553/jmcp.2026.32.12.1529"
       }
     },
     {
@@ -67295,7 +69497,7 @@
         "Consensus Statement"
       ],
       "score": 21,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42590856/",
         "doi": "https://doi.org/10.1111/joim.70145"
@@ -67979,7 +70181,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41449946/",
         "doi": "https://doi.org/10.1080/10641963.2025.2608225"
@@ -68011,7 +70213,7 @@
         "Review"
       ],
       "score": 31,
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-07",
       "links": {
         "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41454796/",
         "doi": "https://doi.org/10.1080/10641963.2025.2608905"
